@@ -1,0 +1,8 @@
+research_results/
+research_scripts/
+research_sources/
+*.zip
+*.csv
+*.xlsx
+*.pdf
+VIS_Prototipo_Interfaccia.html
